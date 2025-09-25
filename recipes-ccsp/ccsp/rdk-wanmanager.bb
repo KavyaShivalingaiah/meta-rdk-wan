@@ -14,8 +14,9 @@ require recipes-ccsp/ccsp/ccsp_common.inc
 #PV = "${GIT_TAG}+git${SRCPV}"
 
 # Please use below part only for release verification/testing
-SRC_URI := "git://github.com/rdkcentral/wan-manager.git;branch=releases/2.12.0-main;protocol=https;name=WanManager;"
+SRC_URI := "git://github.com/KavyaShivalingaiah/wan-manager.git;branch=main;protocol=https;name=WanManager;"
 SRCREV = "${AUTOREV}"
+PV = "${RDK_RELEASE}+git${SRCPV}"
 
 S = "${WORKDIR}/git"
 
