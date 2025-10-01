@@ -12,8 +12,9 @@ DEPENDS = "rdk-logger rdk-wanmanager"
 #PV = "${GIT_TAG}+git${SRCPV}"
 
 # Please use below part only for release verification/testing
-SRC_URI = "git://github.com/rdkcentral/ipoe-health-check.git;branch=releases/1.4.0-main;protocol=https;name=IPoEHealthCheck;"
+SRC_URI = "git://github.com/KavyaShivalingaiah/ipoe-health-check.git;branch=Revert_GPLv2;protocol=https;name=IPoEHealthCheck;"
 SRCREV = "${AUTOREV}"
+PV = "${RDK_RELEASE}+git${SRCPV}"
 
 S = "${WORKDIR}/git"
 
